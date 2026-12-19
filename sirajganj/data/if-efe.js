@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:efe"]={"efer":[27541],"efem":[344549,894836,332076,357,6083,164729,6292],"efemajijul":[1239373]};

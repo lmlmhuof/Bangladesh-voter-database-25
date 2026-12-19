@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:etj"]={"etjoyari":[1151621]};

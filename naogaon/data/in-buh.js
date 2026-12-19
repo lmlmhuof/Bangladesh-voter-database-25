@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:buh"]={"buhiya":[883285,23657,25,715737,6,1,1,2,1,2,76]};

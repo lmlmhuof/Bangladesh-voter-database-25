@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:sma"]={"smabdus":[1104538]};

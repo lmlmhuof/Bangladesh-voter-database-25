@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:lag"]={"lagobi":[1192020]};

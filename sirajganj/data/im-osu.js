@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:osu"]={"osun":[34531,447905,1502601],"osufa":[186566,662224],"osura":[713158],"osuba":[738412],"osuka":[865103],"osumun":[994532],"osuja":[1869817],"osula":[2514420]};

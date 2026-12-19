@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:rir"]={"rirsad":[1045523,83449,27080]};

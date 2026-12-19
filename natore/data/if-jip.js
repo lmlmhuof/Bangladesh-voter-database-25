@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:jip"]={"jipat":[971545],"jiposad":[1457243]};

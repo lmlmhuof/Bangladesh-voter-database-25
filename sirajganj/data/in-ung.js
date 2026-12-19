@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:ung"]={"ungiton":[220763],"ungpol":[1754926]};

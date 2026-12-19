@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:okl"]={"oklima":[2638908]};

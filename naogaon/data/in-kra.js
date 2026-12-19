@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:kra"]={"kranti":[101969,473830,531935,100674,345202,344159],"krant":[662644],"krantaoni":[1683151]};

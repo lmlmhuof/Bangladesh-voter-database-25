@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:efo"]={"efoton":[110648,804506,133456],"efotun":[213529],"efotan":[1080597]};

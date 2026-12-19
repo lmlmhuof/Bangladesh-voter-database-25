@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:idr"]={"idris":[536665,1341045,372295],"idr":[2159621]};

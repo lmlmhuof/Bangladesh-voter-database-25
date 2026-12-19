@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:usn"]={"usna":[718759,327377,1117442],"usnahar":[1550330]};

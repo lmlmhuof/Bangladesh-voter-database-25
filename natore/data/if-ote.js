@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:ote"]={"otel":[724008,231082,572,480]};

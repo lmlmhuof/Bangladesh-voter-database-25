@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:ngu"]={"nguyar":[967217,2]};

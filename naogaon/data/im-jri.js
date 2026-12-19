@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:jri"]={"jrimon":[673564],"jrirna":[1824082]};

@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:ngr"]={"ngri":[674479,4,6]};

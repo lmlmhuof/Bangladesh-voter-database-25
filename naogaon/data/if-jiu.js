@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:jiu"]={"jiut":[667006],"jiutolal":[667014],"jiur":[1370489,9044,188953,549234]};

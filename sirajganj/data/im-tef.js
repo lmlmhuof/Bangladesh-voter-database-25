@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:tef"]={"tefuli":[184843,13915]};

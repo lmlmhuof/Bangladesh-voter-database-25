@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:fum"]={"fumir":[729586,417014],"fumudin":[769328],"fum":[881775],"fumed":[1813529,2,2,780],"fumid":[1818290]};

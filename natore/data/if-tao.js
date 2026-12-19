@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:tao"]={"taoser":[192792],"taoyabul":[260482],"taoladar":[267544],"taoyabel":[272723,156],"taorid":[273023],"taoyabur":[277134,183853],"taoyajul":[652052],"taofik":[654909],"taohid":[987811,172983],"taoyaul":[1354578],"taohidul":[1389345]};

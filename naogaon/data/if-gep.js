@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:gep"]={"gepu":[24042],"gepin":[40021],"gepesbor":[1638676]};

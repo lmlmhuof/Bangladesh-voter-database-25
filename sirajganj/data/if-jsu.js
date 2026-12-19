@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:jsu"]={"jsu":[1856092]};

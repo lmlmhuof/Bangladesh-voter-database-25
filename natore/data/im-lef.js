@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:lef"]={"lefajan":[371770,92070,5183,2,17924]};

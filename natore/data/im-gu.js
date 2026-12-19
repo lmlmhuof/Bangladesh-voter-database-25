@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:gu"]={"gu":[912784,61544,31]};

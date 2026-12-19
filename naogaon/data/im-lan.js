@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:lan"]={"lanisa":[15319,66],"langri":[91774,18,171472],"lani":[224811,4,754826,1313380],"lana":[1820562],"lanur":[2229093]};

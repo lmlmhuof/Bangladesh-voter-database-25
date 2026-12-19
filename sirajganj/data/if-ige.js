@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:ige"]={"igen":[1155041,4954]};

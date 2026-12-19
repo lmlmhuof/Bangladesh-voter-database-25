@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:nay"]={"nayotuyan":[97615],"nayon":[180036],"nayar":[325789,1863339,100,274513],"nayona":[330063,1556220,296744],"nayema":[1253335],"nayomun":[1294367],"nayojan":[1484559],"nayomon":[1640961,330],"nayebi":[1904351],"nayan":[1930612],"nayoton":[2112951],"nayara":[2398383,9],"nayolun":[2637648,59]};

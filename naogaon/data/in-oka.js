@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:oka"]={"okaron":[320147,873714]};

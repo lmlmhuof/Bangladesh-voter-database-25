@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:iku"]={"ikul":[1433578]};

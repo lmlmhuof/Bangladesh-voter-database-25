@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:sfu"]={"sful":[308397,833770]};

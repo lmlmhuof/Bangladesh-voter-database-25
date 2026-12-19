@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:stb"]={"stbanu":[1146976],"stban":[1200726]};

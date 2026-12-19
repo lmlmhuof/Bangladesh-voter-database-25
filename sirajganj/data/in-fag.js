@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:fag"]={"fagun":[448912,108979,1020900,154508,342076],"faguni":[628662],"faguram":[943222,26956]};

@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:hib"]={"hibor":[582061,991478],"hiba":[1580538]};

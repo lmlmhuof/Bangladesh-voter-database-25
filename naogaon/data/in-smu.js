@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:smu"]={"smuti":[75652,475580,1048322,100278,83980,134803]};

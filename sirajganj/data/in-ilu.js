@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:ilu"]={"iluyara":[371036,657660],"iluara":[611128],"ilura":[707658,322015],"ilu":[1680237,892689,76036]};

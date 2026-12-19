@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:enk"]={"enkesokroboti":[1886781]};

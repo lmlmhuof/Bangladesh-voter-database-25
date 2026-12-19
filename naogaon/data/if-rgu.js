@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:rgu"]={"rgutu":[796381]};

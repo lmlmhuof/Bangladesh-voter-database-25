@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:asm"]={"asmsadur":[488046],"asmaul":[656766],"asm":[1000896,240958]};

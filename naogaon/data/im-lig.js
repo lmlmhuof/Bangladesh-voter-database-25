@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:lig"]={"ligar":[757736],"lig":[820394],"ligun":[1184955],"ligotola":[2029303]};

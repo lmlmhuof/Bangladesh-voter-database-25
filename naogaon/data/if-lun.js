@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:lun"]={"lungka":[95124,60,128615],"lunda":[229685,8],"lungfor":[524790,590036,1071243],"lunduya":[591058]};

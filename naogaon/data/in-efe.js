@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:efe"]={"efetara":[110568],"efemarijoyan":[514680],"efem":[1705541,243313],"eferodos":[1890049]};

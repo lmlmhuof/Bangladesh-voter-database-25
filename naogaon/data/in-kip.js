@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:kip"]={"kipota":[108482],"kipar":[311041],"kiptiya":[699767],"kipas":[719041],"kiponta":[747484],"kipotja":[967332],"kipotiya":[1276961,727615],"kipotarun":[2052469]};

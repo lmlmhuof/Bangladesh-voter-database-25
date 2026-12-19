@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:iko"]={"ikotahar":[1365410],"ikota":[1799981],"ikobal":[1856585,10383,734,10277,24378,47878],"ikotara":[1881946],"ikojan":[2096940],"ikorama":[2312755,522]};

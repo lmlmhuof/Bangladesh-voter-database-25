@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:lmi"]={"lmi":[1253089]};

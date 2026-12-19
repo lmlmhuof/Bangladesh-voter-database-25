@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:thi"]={"thir":[138656],"thim":[756289],"thiutoniyas":[825979,490],"thiotoniyas":[1145904],"thiotiniyas":[1161608],"thiotaniyas":[1209231],"thiuteniyas":[1209811],"thiotoniyal":[1238379,22],"thiofil":[1239149]};

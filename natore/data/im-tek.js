@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:tek"]={"tekaroma":[577275],"tekeroma":[577460]};

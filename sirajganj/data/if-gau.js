@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:gau"]={"gausur":[64778],"gausar":[233775],"gauth":[236929],"gaus":[558511,2080709,1298],"gausul":[1741867,193]};

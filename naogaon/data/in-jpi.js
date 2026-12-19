@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:jpi"]={"jpin":[420967],"jpiya":[1399527]};

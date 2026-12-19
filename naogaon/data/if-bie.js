@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:bie"]={"biem":[766268,874200],"biesbor":[1802072]};

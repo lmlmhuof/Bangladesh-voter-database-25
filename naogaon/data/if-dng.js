@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:dng"]={"dngka":[63286,44760,607172]};

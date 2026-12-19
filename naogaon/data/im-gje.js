@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:gje"]={"gjeto":[1562334]};

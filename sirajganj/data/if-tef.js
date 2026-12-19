@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:tef"]={"tefajol":[632847,1257604,218162],"tefat":[702061,259404,1629898],"tefij":[1278824]};

@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:atn"]={"atnajan":[158653,50684],"atnamon":[557957,2],"atna":[969974]};

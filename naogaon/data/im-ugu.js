@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:ugu"]={"ugun":[61426,28752,61],"uguni":[233600]};

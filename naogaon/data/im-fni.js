@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:fni"]={"fni":[885177,197230]};

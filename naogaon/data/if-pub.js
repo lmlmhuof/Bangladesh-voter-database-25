@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:pub"]={"puba":[322087,7,531609],"pubat":[782495],"puban":[2139927]};

@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:mju"]={"mjur":[620979,1830898],"mjurul":[864025,1047864]};

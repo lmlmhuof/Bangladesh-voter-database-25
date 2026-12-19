@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:ium"]={"iumus":[409576],"iumidin":[1870975]};

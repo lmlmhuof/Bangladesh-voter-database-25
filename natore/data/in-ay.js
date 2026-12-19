@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:ay"]={"ay":[379650,22173,447160]};

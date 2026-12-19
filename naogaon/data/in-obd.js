@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:obd"]={"obdjot":[1212248],"obdur":[1376816],"obdot":[2282243]};

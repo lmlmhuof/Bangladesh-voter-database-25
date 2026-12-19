@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:kog"]={"koga":[46991],"kogomaya":[678937],"kogiya":[1096823,18,19168],"kogodobanu":[1192830],"kogeja":[2025997]};

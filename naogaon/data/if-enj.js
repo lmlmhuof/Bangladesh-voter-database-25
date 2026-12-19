@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:enj"]={"enjob":[1416133],"enjayodul":[2229638]};

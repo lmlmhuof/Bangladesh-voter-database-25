@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:eta"]={"etaj":[322530],"etabul":[356278],"etaki":[650154],"etab":[869265],"etaful":[916388,30482,3937,575],"etafur":[949262]};

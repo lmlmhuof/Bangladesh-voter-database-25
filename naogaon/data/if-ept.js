@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:ept"]={"eptaj":[343706],"eptajul":[1606351,412668]};

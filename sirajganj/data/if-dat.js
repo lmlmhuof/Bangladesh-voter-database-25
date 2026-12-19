@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:dat"]={"dat":[1030767,1598646],"datarasos":[1283679],"datar":[2091813,510063]};

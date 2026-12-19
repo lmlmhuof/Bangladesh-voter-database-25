@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:nel"]={"nelu":[62589,285898],"nelobar":[1751761]};

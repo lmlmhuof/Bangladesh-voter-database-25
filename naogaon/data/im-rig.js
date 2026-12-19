@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:rig"]={"rigun":[9575],"rigori":[159088,179,28],"rigiya":[606735],"rigoni":[1497445]};

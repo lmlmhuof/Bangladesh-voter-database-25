@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:aui"]={"auisi":[2136663,5243]};

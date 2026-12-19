@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:foi"]={"foimodin":[150185,427966,98607],"foi":[676754,573998],"foimudin":[1176654,22,33206,37,23,379294]};

@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:nao"]={"naosad":[59830,191526,8620,359866,1306],"naoyab":[426243],"naoyaj":[637916,45179],"naoser":[736203,591022]};

@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:neg"]={"negendr":[789089],"negu":[1141224],"negar":[1752719]};

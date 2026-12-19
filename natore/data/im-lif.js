@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:lif"]={"lifa":[205428,858413],"liful":[343212,115971],"lifon":[595215,780842],"lifuli":[848935],"lifusi":[966487],"lifali":[1399641]};

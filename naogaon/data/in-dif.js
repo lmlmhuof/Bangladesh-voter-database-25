@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:dif"]={"difarul":[964483,2517],"difa":[1454694],"difan":[1945066]};

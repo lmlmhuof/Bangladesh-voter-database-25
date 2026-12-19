@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:kua"]={"kuamari":[1437741]};

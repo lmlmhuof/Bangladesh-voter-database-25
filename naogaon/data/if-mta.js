@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:mta"]={"mtaj":[934082,38655,6,887217,119679,432,274981],"mtasar":[979097]};

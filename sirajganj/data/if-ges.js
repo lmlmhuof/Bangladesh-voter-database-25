@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:ges"]={"ges":[698360,163665],"geso":[712086],"gesu":[921870,301855]};

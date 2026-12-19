@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:kiy"]={"kiyaron":[108795],"kiyetoto":[179563],"kiyamon":[315924],"kiyaton":[421444,55,2,22793,173588,14951],"kiya":[660112,1125112,222151,219541,457,2],"kiyumon":[1780821],"kiyori":[2248607]};

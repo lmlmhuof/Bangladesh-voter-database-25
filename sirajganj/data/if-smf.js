@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:smf"]={"smfojolar":[1440857]};

@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:bap"]={"bapotisotina":[40312,193620],"bapotis":[68706],"bapi":[838158,305091,534727,48,33,69973,10383,80692]};

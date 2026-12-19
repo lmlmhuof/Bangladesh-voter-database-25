@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:nta"]={"nta":[1035531]};

@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:moi"]={"moiful":[346739,302806,383657,961212,13493,172135,59],"moilatun":[2618638]};

@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:rmu"]={"rmumu":[126115,6,376917]};

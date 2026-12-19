@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:sta"]={"star":[95930,300748,1030435,5065,7491,687]};

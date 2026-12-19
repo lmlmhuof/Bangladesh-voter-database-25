@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:gam"]={"gamu":[88177,4,11],"gamala":[138117],"gameda":[202006],"gamudasi":[522191,2,63],"gametri":[818406]};

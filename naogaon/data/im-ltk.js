@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:ltk"]={"ltki":[132620]};

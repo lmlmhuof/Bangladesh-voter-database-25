@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:uge"]={"ugen":[67842],"uges":[119871,10392]};

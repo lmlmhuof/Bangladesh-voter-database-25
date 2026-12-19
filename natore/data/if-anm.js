@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:anm"]={"anmafaj":[84824,7],"anm":[465690,209386,395,331982,234949]};

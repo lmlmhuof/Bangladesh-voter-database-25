@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:alg"]={"algalib":[162446,2445157],"algajali":[2215691]};

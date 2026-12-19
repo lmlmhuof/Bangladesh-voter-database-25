@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:pyo"]={"pyogambor":[820192],"pyogombor":[820827,99]};

@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:lej"]={"lejamodin":[6299,283617],"leju":[165395,242539],"lejam":[211275,172000,152474,22179,49771],"lejamot":[432681],"lejamat":[1213118]};

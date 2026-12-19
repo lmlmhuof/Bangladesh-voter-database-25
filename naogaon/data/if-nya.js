@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:nya"]={"nyar":[967191,2,2,2,17,16,568,84,97780]};

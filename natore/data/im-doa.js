@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:doa"]={"doani":[1248417,67]};

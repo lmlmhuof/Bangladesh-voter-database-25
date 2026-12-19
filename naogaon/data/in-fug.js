@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:fug"]={"fugo":[93082],"fugi":[107958],"fugiya":[229626],"fugoni":[682591],"fugomoni":[815261],"fugoli":[971637],"fugon":[1094789]};

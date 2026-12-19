@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:tia"]={"tia":[69810,335516,196416,1924,1101,1234,83279,167653,348534,14],"tiaemkudorotikuda":[1867705]};

@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:arn"]={"arngo":[1941794],"arng":[2264247,38809,244667,2442,713]};

@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:mnu"]={"mnu":[601498,298678],"mnul":[1878451]};

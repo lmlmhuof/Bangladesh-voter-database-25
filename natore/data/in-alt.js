@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:alt"]={"altofik":[71681,317159,341537,15820,33995,57666,73986]};

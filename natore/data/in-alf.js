@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:alf"]={"alfaruk":[42403],"alfaruki":[314636],"alfahedin":[675277],"alfahad":[997744],"alfarabi":[1055494],"alfatah":[1368783],"alfatun":[1421134]};

@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:pip"]={"pipul":[3759],"pipolu":[23572,76061,16007,60,271592],"pipas":[60067,177297]};

@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:bei"]={"beiguni":[42424],"beiful":[169291,1042020],"beili":[953528,454045],"beiji":[1005154]};

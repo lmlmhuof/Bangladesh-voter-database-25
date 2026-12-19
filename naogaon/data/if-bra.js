@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:bra"]={"brajesbor":[54808],"brakos":[664006],"brajen":[1030318],"brana":[1444418],"bramosur":[1570726]};

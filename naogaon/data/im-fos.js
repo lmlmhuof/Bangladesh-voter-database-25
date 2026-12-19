@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:fos"]={"fosa":[56951],"fosirun":[101443,70],"foseda":[286402],"fosenur":[293275],"fosiron":[330725,735824,82,4640,21864,362062,380,832,641],"fosoli":[364032],"fosiran":[412379,34898],"fosiya":[590603],"fosijan":[605063],"fos":[760382,719269],"fosomon":[767356],"fosolini":[1037281],"fosimon":[1162442,97469],"fosilatun":[1208748]};

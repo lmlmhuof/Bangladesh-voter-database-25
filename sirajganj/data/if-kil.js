@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:kil"]={"kili":[607650,60385],"kilim":[667046],"kilas":[703450,188712],"kilam":[2387224]};

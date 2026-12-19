@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:dro"]={"droyom":[979251],"drong":[2013556]};

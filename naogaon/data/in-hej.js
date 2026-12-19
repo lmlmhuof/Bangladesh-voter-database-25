@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:hej"]={"hejobulah":[353386,38447,54216,203571],"hejubulah":[431939],"hejobun":[778012],"hejatus":[1272023],"hejatul":[1281456],"hejobulja":[1372452],"hejobuljah":[1432050],"hejam":[1544382,3880,9395,2714,443],"hejaji":[1720185,1050],"hejarul":[2292019]};

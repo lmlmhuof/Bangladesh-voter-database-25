@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:umr"]={"umrit":[1732260]};

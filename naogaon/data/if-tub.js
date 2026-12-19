@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:tub"]={"tub":[29001,1188300],"tubu":[106028],"tubojul":[126967,222659],"tubul":[166852],"tubuya":[186262],"tubar":[394643,1197717],"tubiyas":[540677,1238,81,5558,81607,92537],"tubiyes":[846480],"tuboya":[875165],"tubibur":[1363370],"tubola":[1602778],"tubana":[1798271],"tubarodi":[2048935]};

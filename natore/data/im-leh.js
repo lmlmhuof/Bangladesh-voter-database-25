@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:leh"]={"lehema":[62835,470642,10400,49938,84967],"lehejan":[134122,1122879],"lehebanu":[534194],"lehiya":[798879],"leholatun":[978804,2815,2]};

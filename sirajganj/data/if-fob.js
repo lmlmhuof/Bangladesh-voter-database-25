@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:fob"]={"fobar":[531014],"fobir":[634745,2001734],"fobu":[1806283]};

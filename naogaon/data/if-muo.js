@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:muo"]={"muonjoy":[1445281]};

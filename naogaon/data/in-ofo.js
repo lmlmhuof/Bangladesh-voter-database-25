@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:ofo"]={"ofojan":[33146],"ofol":[64640,254618],"ofodin":[95650,146756],"oforad":[102000],"ofoser":[331837,10468,88046],"ofosori":[1184307],"ofosar":[1520316],"oforun":[1725709]};

@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:hut"]={"hutfor":[461141],"hutu":[483671,863,482688,349035,8,20,694170],"hutokja":[1422653],"hutoram":[1911361]};

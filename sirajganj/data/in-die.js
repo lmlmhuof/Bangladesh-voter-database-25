@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:die"]={"dieisemesomio":[634566],"diem":[1666037,18149,394604,592883]};

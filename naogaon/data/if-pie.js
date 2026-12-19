@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:pie"]={"piem":[1371451,404601,94072,411524],"piemsaful":[1775438]};

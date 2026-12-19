@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:jeb"]={"jebor":[48732,487137,67447,117317],"jebur":[94127],"jebu":[106658],"jebad":[262432],"jebol":[462719,109973],"jebas":[527372,634,201951,107662],"jebona":[657913],"jebobar":[774407],"jebar":[835062,128],"jebodul":[917263],"jeber":[929929],"jebiyar":[1144049],"jebiyas":[1145897],"jebanur":[1361752,67]};

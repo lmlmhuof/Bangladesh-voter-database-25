@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:gip"]={"gipi":[2285110]};

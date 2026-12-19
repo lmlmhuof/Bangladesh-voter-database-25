@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:ifm"]={"ifmo":[621630,1580131]};

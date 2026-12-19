@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:net"]={"netri":[530853],"netj":[1065647,1244823],"neta":[2534389,138,6],"netu":[2651982]};

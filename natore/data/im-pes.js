@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:pes"]={"pesona":[102062],"pesta":[314889,377595,381859,232463],"pesokari":[415191],"pesokarunesa":[498799],"pesob":[522113],"pesokar":[643297,38891],"pesoyara":[695198,513784]};

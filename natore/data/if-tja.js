@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:tja"]={"tjangra":[258801,1093264,110423],"tjangor":[578490,881265]};

@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:ktr"]={"ktrotula":[2219047],"ktrot":[2219097]};

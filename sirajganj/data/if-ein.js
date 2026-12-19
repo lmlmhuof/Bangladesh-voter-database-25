@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:ein"]={"eintaj":[2584110]};

@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:ord"]={"ordhir":[575915],"ordhendu":[883294,78272],"ordbet":[1666899]};

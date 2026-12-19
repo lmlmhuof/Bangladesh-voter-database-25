@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:red"]={"redaton":[309633],"redan":[570080],"rediron":[855387],"redoyan":[978480,2,2,2,522425,7,63,717,441],"redoyon":[978490],"redoyana":[1339016],"redona":[1501020],"reduyan":[1501063],"redana":[2482766,8798]};

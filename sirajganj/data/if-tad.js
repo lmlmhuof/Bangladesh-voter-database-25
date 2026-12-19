@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:tad"]={"tader":[266012,38881,164355,731436,89173],"tadukodar":[611100],"tadolukodar":[668649],"tadul":[1665229,259180,160,162,64,21,290]};

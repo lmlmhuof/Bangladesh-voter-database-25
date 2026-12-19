@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:spi"]={"spirit":[585140],"spikar":[1073010]};

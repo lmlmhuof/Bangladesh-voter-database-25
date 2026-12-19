@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:ask"]={"askan":[1474489],"askor":[2164374,13580]};

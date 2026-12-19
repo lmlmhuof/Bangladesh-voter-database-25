@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:iut"]={"iuti":[512253],"iutuniya":[962252],"iutuna":[962301],"iutina":[988958],"iuthi":[2141646]};

@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:epi"]={"epir":[1492934,58,88,2,2],"epiyar":[2213159]};

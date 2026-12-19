@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:mko"]={"mkor":[553299,392649,534246]};

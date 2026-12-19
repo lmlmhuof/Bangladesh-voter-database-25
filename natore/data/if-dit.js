@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:dit"]={"ditula":[727305],"ditulah":[922668],"dita":[998090],"dit":[1455128]};

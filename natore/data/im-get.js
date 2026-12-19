@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:get"]={"getijan":[173177,729659,4],"getayara":[352127],"getuyara":[352129],"getu":[401298,425108],"geti":[724788,51582,49656,80,72],"getobala":[1013766],"getori":[1041022],"getujan":[1198159],"getimon":[1322161]};

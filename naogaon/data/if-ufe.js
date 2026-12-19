@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:ufe"]={"ufer":[761988,58,5749,398,56,1187689]};

@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:rti"]={"rtiki":[899102,15923]};

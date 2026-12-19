@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:jtg"]={"jtgi":[93350]};

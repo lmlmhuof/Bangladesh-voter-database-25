@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:the"]={"thebu":[101918],"thepo":[121719],"themoko":[193464],"thesoka":[193465,570491],"thebora":[196500],"themoka":[417449,346670,34,62703],"thepa":[604485],"thepei":[805438],"thedu":[1394206],"thejomot":[1486797],"theju":[1905110]};

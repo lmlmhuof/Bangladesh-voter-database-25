@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:ard"]={"ardota":[1071038],"ardri":[1265774],"ardbot":[1295805]};

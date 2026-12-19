@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:jti"]={"jti":[1002936]};

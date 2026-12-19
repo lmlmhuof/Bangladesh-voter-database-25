@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:nui"]={"nuiful":[1799652,128195,330346,14,2,623]};

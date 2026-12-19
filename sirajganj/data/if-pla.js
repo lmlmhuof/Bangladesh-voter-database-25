@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:pla"]={"plal":[618154,93696,1133601],"plas":[697792]};

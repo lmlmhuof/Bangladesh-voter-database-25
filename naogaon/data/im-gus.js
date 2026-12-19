@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:gus"]={"gusehara":[144554],"gusila":[250250,162349,729827],"gusehera":[258527],"gusuri":[325940],"gusopomi":[330787],"gusimon":[555622],"gusi":[606706,2],"gusiya":[1062503],"gusorana":[1075948],"guson":[1099169],"guso":[1125531],"gust":[1311434,424176],"gusani":[1587457],"gusona":[1916558],"gusa":[1970911]};

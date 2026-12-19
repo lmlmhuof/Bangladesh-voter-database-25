@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:gao"]={"gaoyara":[178324],"gaori":[227603],"gaohara":[288374,650,44381,11318,96896,125,543,1418191],"gaoya":[375226],"gaosiya":[773872,1552320]};

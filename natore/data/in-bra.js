@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:bra"]={"brajil":[206762],"brajul":[448439],"brat":[1193443]};

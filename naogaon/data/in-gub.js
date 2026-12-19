@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:gub"]={"gubin":[63057,98,5143,69533,17603,69497,501316],"gubind":[276484]};

@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:jui"]={"juiri":[148133],"juirin":[619814,446785],"juin":[665619],"juijer":[719720],"jui":[757158],"juiran":[1459941]};

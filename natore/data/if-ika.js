@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:ika"]={"ikamot":[626804],"ika":[734557,319952],"ikabar":[1053333],"ikabobor":[1057378,80831],"ikaj":[1069199],"ikab":[1304720],"ikabor":[1425047],"ikaborar":[1447809],"ikabula":[1461997,2,178],"ikabulah":[1462180]};

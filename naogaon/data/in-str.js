@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:str"]={"strir":[676500],"stritika":[1683857]};

@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:nin"]={"ninotula":[122080],"nin":[183094,937087],"ninojal":[222870,363],"ninjal":[223346],"ninudin":[653661],"ninjon":[825825],"ninu":[902521,58784,2,10,8,158619,1323290],"nintu":[1118257],"nina":[1159213,1469643],"ningom":[2234776],"nindronath":[2313352],"ningkuj":[2515269]};

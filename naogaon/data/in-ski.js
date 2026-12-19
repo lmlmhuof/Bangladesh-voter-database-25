@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:ski"]={"ski":[2267358,2998]};

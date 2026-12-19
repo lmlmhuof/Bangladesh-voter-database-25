@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:jei"]={"jeiful":[149889],"jeigun":[168855],"jeiji":[228381],"jeimin":[466563],"jeisan":[496309],"jein":[1848201],"jeina":[1868628],"jeiyasomin":[2143054]};

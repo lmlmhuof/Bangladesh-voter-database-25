@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:fet"]={"fetomoni":[136258],"fet":[136315,1334362,499787,248388],"fetamun":[164081,237761],"fete":[1232439],"fetamon":[1251280],"fetojan":[1680150,524319]};

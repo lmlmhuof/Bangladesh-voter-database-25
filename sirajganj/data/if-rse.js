@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:rse"]={"rsek":[217986,382]};

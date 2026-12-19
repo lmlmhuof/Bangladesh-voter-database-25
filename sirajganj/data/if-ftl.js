@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:ftl"]={"ftlul":[2137262]};

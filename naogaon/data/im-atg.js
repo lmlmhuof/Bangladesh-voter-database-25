@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:atg"]={"atgem":[1146849]};

@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:alk"]={"alkader":[14378],"alkafi":[31348,1165549],"alkadir":[152320],"alkariyad":[247414],"alkausar":[659237],"alkaosar":[937990,4501],"alkamoran":[1336094]};

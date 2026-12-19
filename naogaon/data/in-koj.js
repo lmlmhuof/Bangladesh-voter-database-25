@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:koj"]={"koji":[93078,1332885],"kojiul":[103096],"kojoni":[374225],"kojimudin":[432390,251782],"kojim":[591507],"kojoru":[875106],"koj":[910609],"kojeda":[1095071],"kojem":[1118576],"kojesta":[1429899],"kojol":[1472034],"kojoli":[1836270],"kojole":[2028291],"kojibor":[2066719],"kojirun":[2093984]};

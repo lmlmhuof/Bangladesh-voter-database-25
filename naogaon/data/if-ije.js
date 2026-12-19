@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:ije"]={"ijer":[2008627,99902,10549,52790,400,5459]};

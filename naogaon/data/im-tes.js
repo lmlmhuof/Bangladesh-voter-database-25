@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:tes"]={"tesori":[62490,37785,93],"tesomi":[115499,135],"tesoron":[125883],"tesur":[444904],"tesiya":[1591422],"tesolima":[1739508]};
